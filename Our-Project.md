@@ -9,4 +9,4 @@ We thought of dividing the project into three steps:
 
 <img src="https://raw.githubusercontent.com/Bagnis-Gabriele/Robotic-hand/master/photos/schemes/Project_steps.jpg" alt="Project Steps" width=100%/>
 
-##### [Torna alla Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
+##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
