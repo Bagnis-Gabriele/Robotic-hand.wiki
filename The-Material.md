@@ -28,7 +28,7 @@ Emotiv is used for control the robotic hand whit the thought.
 
 The Raspberry Pi is a series of small single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote teaching of basic computer science in schools and in developing countries. The original model became far more popular than anticipated, selling outside its target market for uses such as robotics.
 
-it is used to execute the code and allow to take the data from the sensors, process it and then send it to arduino and finally perform the movements.
+Raspberry is used to execute the code and allow to take the data from the sensors, process it and then send it to arduino and finally perform the movements.
 
 [Raspberry](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
 
