@@ -6,7 +6,7 @@
 
 The **Leap** Motion Controller is an **optical hand tracking** module that captures the **movements** of your **hands** with unparalleled **accuracy**.
 
-**Leap ** sensor is used for **take information** about the **human's hand** and for **control** the **robotic hand**. 
+** Leap ** sensor is used for **take information** about the **human's hand** and for **control** the **robotic hand**. 
 
 [LeapMotion](https://www.ultraleap.com)
 
