@@ -5,7 +5,7 @@
 * ### [Our Team](https://github.com/Gabriele-Bagnis-School/Robotic-hand/wiki/Our-Team#our-team)
 * ### [Robotic Hand](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki/The-Hand)
 * ### The Programs
-* ### [The material](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki/The-Material)
+* ### [The material](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki/The-Materials)
 
 
 ###### _We thank the Italian Institute of Technology of Genoa for providing us with the material and ideas and the ITIS Mario Delpozzo of Cuneo for helping us during this project._
