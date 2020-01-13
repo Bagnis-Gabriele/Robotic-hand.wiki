@@ -1,0 +1,99 @@
+# The Programs
+The programs that connect the some devices and manage the data have been created by dividing the process into different Steps.
+
+## ARDUINO
+***
+1. ### Test of Robotic Hand and Servo Motors
+
+    `Arduino Programming Language`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Open_close_hand/Open_close_hand.ino)
+
+    In this program we have tested the use of Arduino Servo motors to open and close the hand gradually.
+***
+***
+2. ### Control of each finger with buttons
+
+    `Arduino Programming Language`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/hand_controlled_with_buttons/hand_controlled_with_buttons.ino)
+
+    We have improved the program, in this phase it is possible to control each finger through two buttons. With one button you open your finger while with the other it closes.
+***
+***
+3. ### Test of reception and sending of data with Python
+
+    `Arduino Programming Language`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Arduino_python_link/Communication_test_between_Arduino_and_python/Communication_test_between_Arduino_and_python.ino)
+
+    We have sent and received data from Arduino. During the test of this program we noticed that the TX and RX LEDs indicate if the sending or receiving of data occurs by lighting up.
+***
+***
+4. ### Use of the hand by setting the Servo motors based on the data received
+
+    `Arduino Programming Language`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/Leap/Sending_Servo_data_to_Arduino_from_python/Sending_Servo_data_to_Arduino_from_python.ino)
+
+    This is the final Arduino program, after this the code has no longer been changed except for the data sent as confirmation. In this script Arduino receives the data from Python as a string of 15 characters and processes it to form 5 digits indicating the position to which the Servo motor must go.
+***
+
+## PYTHON - ARDUINO
+***
+1. ### Data transfer test from Python to arduino
+
+    `Python`
+
+    [View code]()
+
+    This program is a test for sending and receiving data from arduino with Python. The other files in the folder are also required to run this program.
+***
+
+## LEAP
+***
+1. ### Reading Leap data
+
+    `Python`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Test_data_collection_from_Leap/Sample.py)
+
+    Testing the use of the Leap with python. In this first phase we read the data of the hands read by the Leap slightly modifying a program provided by the application of the sensor. The other files in the folder are also required to run this program.
+***
+***
+2. ### Calculating finger distance
+
+    `Python`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Leap_data_collection_and_finger_distance_calculation/Sample.py)
+
+    Having the data we had to find a way to understand where the various fingers were. So we decided to calculate the distance of the fingertips from the center of the hand to understand if the finger was open, closed or in an intermediate state. The other files in the folder are also required to run this program.
+***
+***
+3. ### Send the data of the Servo motors to Arduino based on the inputs of the Leap
+
+    `Python`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/Leap/Python_program/Sample.py)
+
+    This is the final program. In this script, we calculated Servo motor data based on data received from the Leap. Finally we added the previously tested code to send the data to Arduino. The other files in the folder are also required to run this program.
+***
+
+## EMOTIV
+***
+1. ### Reading keys and sending data of Servo motors to Arduino
+
+    `Python`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/Emotiv/Sending_Emotiv_Servo_data_to_Arduino_from_python.py)
+
+    This program constantly reads keyboard inputs and transforms them into data for Servo motors based on the key pressed; "o" to open the hand and "c" to close the hand.
+***
+1. ### Automatic click of keys based on thought
+
+    `Emokey`
+
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/Emotiv/Emokey.ekm)
+
+    This script is for an Emotiv software and allows you to click a button based on what the user thinks. In this case click the "c" key when the user thinks of pulling something towards himself and the "c" key when the user thinks of pushing something away from himself.
+***
