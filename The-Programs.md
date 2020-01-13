@@ -97,3 +97,5 @@ The programs that connect the some devices and manage the data have been created
 
     This script is for an Emotiv software and allows you to click a button based on what the user thinks. In this case click the "c" key when the user thinks of pulling something towards himself and the "c" key when the user thinks of pushing something away from himself.
 ***
+
+##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
