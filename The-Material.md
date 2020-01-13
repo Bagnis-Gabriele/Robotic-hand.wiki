@@ -8,4 +8,12 @@ The **Leap** Motion Controller is an **optical hand tracking** module that captu
 
 [LeapMotion](https://www.ultraleap.com)
 
+## Emotiv
+
+![Emotiv](https://www.mindtecstore.com/media/image/product/2025/lg/emotiv-epoc-14-channel-mobile-eeg-headset-professional-measurements~4.jpg)
+
+The EMOTIV EPOC+ is designed for scalable and contextual human brain research and provides access to professional grade brain data with a quick and easy to use design.
+
+[Emotiv](https://www.emotiv.com)
+
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
