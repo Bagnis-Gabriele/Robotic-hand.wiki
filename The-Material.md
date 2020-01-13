@@ -16,4 +16,32 @@ The EMOTIV EPOC+ is designed for scalable and contextual human brain research an
 
 [Emotiv](https://www.emotiv.com)
 
+## Raspberry pi 3
+
+![Raspberry](https://www.raspberrypi.org/homepage-9df4b/static/8ca4b04c6593a114ae562d25b6161d94/a0db7/8c67a3e02f41441dae98f8b91c792c1e1b4afef1_770a5842.jpg)
+
+The Raspberry Pi is a series of small single-board computers developed in the United Kingdom by the Raspberry Pi Foundation to promote teaching of basic computer science in schools and in developing countries. The original model became far more popular than anticipated, selling outside its target market for uses such as robotics.
+
+[Raspberry](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
+
+## Arduino UNO
+
+![Arduino](https://cdn-reichelt.de/bilder/web/xxl_ws/A300/ARDUINO_UNO_DIP_01.png)
+
+Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board.
+
+[Arduino](https://www.arduino.cc)
+
+### Servo motor
+
+![Servo](https://i.pinimg.com/originals/5b/72/cb/5b72cb5a82379a7b7982305da2946bcc.png)
+
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback.
+
+## 3D Printer 
+
+![Printer](http://www.stampa3dsud.it/3266-large_default/kit-original-prusa-i3-mk3.jpg)
+
+[Prusa Printer](https://www.prusa3d.it/original-prusa-i3-mk3-it/)
+
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
