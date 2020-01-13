@@ -46,7 +46,7 @@ The **EMOTIV EPOC+** is designed for scalable and contextual **human brain** res
 
 ![Servo](https://i.pinimg.com/originals/5b/72/cb/5b72cb5a82379a7b7982305da2946bcc.png)
 
-A **servomotor** is a** rotary actuator** or **linear actuator** that allows for **precise control** of **angular** or **linear position**, **speed** and **acceleration**. It consists of a **suitable motor** coupled to a **sensor** for **position feedback**.
+A **servomotor** is a **rotary actuator** or **linear actuator** that allows for **precise control** of **angular** or **linear position**, **speed** and **acceleration**. It consists of a **suitable motor** coupled to a **sensor** for **position feedback**.
 
 We used these **servomotor** for **moving fingers**.
 
