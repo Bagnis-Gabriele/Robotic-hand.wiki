@@ -16,7 +16,7 @@ The **Leap** Motion Controller is an **optical hand tracking** module that captu
 
 The **EMOTIV EPOC+** is designed for scalable and contextual **human brain** research and provides access to professional **grade brain data** with a quick and easy to use design.
 
-**Emotiv ** is used for **control** the **robotic hand** with **thought**.
+**Emotiv** is used for **control** the **robotic hand** with **thought**.
 
 [Emotiv](https://www.emotiv.com)
 
