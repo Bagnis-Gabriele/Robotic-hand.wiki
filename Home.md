@@ -1,8 +1,8 @@
 # **Robotic Hand**
 ### Project of Bagnis Gabriele, Bruno Luca, Cuniberti Andrea, Genovese Tommaso and Giavelli Luca.
 
-* ### Our Idea
-* ### Our Team
+* ### [Our Project](https://github.com/Gabriele-Bagnis-School/Robotic-hand/wiki/Our-Project#our-project)
+* ### [Our Team](https://github.com/Gabriele-Bagnis-School/Robotic-hand/wiki/Our-Team#our-team)
 * ### Robitic Hand
 * ### The Programs
 * ### The Material
