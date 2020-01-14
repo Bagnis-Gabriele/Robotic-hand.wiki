@@ -87,7 +87,7 @@ The programs that connect the some devices and manage the data have been created
 
     [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/Emotiv/Sending_Emotiv_Servo_data_to_Arduino_from_python.py)
 
-    This program constantly reads keyboard inputs and transforms them into data for Servo motors based on the key pressed; "o" to open the hand and "c" to close the hand.
+    This program constantly reads keyboard inputs and transforms them into data for Servo motors based on the key pressed; "o" to open the hand and "c" to close the hand. The other files in the folder are also required to run this program.
 ***
 1. ### Automatic click of keys based on thought
 
