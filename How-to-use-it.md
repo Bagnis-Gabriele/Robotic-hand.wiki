@@ -4,9 +4,9 @@
    
    1. Go on [LeapMotion](https://developer.leapmotion.com/setup/desktop) download and install the v2  version for your OS.
 
-   2. After have install leap motion, sometimesis necessary install the driver of leap. 
+   2. After have installed Leap Motion, sometimes is necessary install the driver of the Leap. 
       
-      1. Go to the **leap Motion** folder:
+      1. Go to the **Leap Motion** folder:
 
       ![](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/schemes/1.PNG?raw=true)
 
@@ -24,7 +24,7 @@
 
 3. ## Python
 
-   1. Go on [Python2](https://www.python.org/downloads/release/python-272/) download the version for your OS and architecture.
+   1. Go on with the [Python2](https://www.python.org/downloads/release/python-272/) download the version for your OS and architecture.
 
   ### How to install python
    
@@ -34,7 +34,7 @@
    
    3. ![](https://www.howtogeek.com/wp-content/uploads/2017/05/ximg_591a096e967dd.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.H7jTt7o2jS.png)
 
-     On the directory selection screen, leave the directory as “Python27” and click “Next.”
+     On the directory selection screen, select the directory as “Python27” and click “Next.”
 
    4. ![](https://www.howtogeek.com/wp-content/uploads/2017/05/ximg_591a09e55df0e.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.Sy31NTwaIO.png)
 
@@ -46,7 +46,7 @@
 
 4. ## Arduino
 
-   1. Go on [Arduino](https://www.arduino.cc/en/Main/Software) download and install the IDE for your system.
+   1. Go on [Arduino](https://www.arduino.cc/en/Main/Software) download and install the IDE for your operating system.
 
 5. ## How to use 
 
