@@ -20,18 +20,6 @@ The **EMOTIV EPOC+** is designed for scalable and contextual **human brain** res
 
 [Emotiv](https://www.emotiv.com)
 
-
-
-## Raspberry pi 3
-
-![Raspberry](https://www.raspberrypi.org/homepage-9df4b/static/8ca4b04c6593a114ae562d25b6161d94/a0db7/8c67a3e02f41441dae98f8b91c792c1e1b4afef1_770a5842.jpg)
-
-**Raspberry Pi** is a small **single-board** computer developed in the United Kingdom by the Raspberry Pi Foundation to **promote teaching** of basic computer science in **schools** and in developing countries. The original model became far more popular than anticipated, selling outside its target market for uses such as **robotics**.
-
-**Raspberry** is used to **execute** the **code** and allow to **take** the **data** from the **sensors**, **process** it and then to **send** it to **Arduino** and finally to **perform** the **movements**.
-
-[Raspberry](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
-
 ## Arduino UNO
 
 ![Arduino](https://cdn-reichelt.de/bilder/web/xxl_ws/A300/ARDUINO_UNO_DIP_01.png)
