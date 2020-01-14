@@ -20,6 +20,8 @@
    
    3. ![](https://www.howtogeek.com/wp-content/uploads/2017/05/ximg_591a096e967dd.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.H7jTt7o2jS.png)
 
+     On the directory selection screen, leave the directory as “Python27” and click “Next.”
+
 
 
 4. ## Arduino
