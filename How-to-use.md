@@ -14,6 +14,8 @@
 
 4. ## Arduino
 
+     1. Go on [Arduino](https://www.arduino.cc/en/Main/Software) download the IDE for your system.
+
 5. ## How to use 
 
 
