@@ -50,4 +50,27 @@
 
 5. ## How to use 
 
+   1. ### Python
+
+      1. Download the code folder of the project.
+
+         [Code folder](https://github.com/Bagnis-Gabriele/Robotic-hand/tree/master/definitive_code)
+
+      2. Import library:
+
+         **pyserial** for communication **python-arduino**:
+
+         ![](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/schemes/pyserial.PNG?raw=true)
+
+         **pynput** for use **Emotiv**
+
+         ![](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/schemes/pynput.PNG?raw=true)
+
+      3. For execute the code use this command: 
+   
+         ![](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/schemes/Screenshot%202020-01-14%20at%2010.21.52.png?raw=true)
+
+
+
+
 
