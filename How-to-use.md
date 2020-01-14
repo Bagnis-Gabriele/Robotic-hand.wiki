@@ -12,12 +12,12 @@
 
    1. Go on [Python2](https://www.python.org/downloads/release/python-272/) download the version for your OS and architecture.
 
-   ### How to install python
+  ### How to install python
    
    2. ![](https://www.howtogeek.com/wp-content/uploads/2017/05/ximg_591a08fbade0d.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.Ek8uabkect.png)
      Click next.
    
-   3.![](https://www.howtogeek.com/wp-content/uploads/2017/05/ximg_591a096e967dd.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.H7jTt7o2jS.png)
+   3. ![](https://www.howtogeek.com/wp-content/uploads/2017/05/ximg_591a096e967dd.png.pagespeed.gp+jp+jw+pj+ws+js+rj+rp+rw+ri+cp+md.ic.H7jTt7o2jS.png)
 
 4. ## Arduino
 
