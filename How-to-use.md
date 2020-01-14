@@ -2,7 +2,7 @@
 
 1. ## Leap 
    
-&nbsp;1. Go on [LeapMOtion.com](https://developer.leapmotion.com/setup/desktop) download and install the v2  version for your OS.
+&nbsp;1. Go on [LeapMotion](https://developer.leapmotion.com/setup/desktop) download and install the v2  version for your OS.
 
 2. ## Emotiv
     
