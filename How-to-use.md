@@ -2,11 +2,11 @@
 
 1. ## Leap 
    
-&nbsp;1. Go on [LeapMotion](https://developer.leapmotion.com/setup/desktop) download and install the v2  version for your OS.
+1. Go on [LeapMotion](https://developer.leapmotion.com/setup/desktop) download and install the v2  version for your OS.
 
 2. ## Emotiv
     
-&nbsp;1. Go on 
+1. Go on 
 
 3. ## Python
 
@@ -14,7 +14,7 @@
 
 4. ## Arduino
 
-     1. Go on [Arduino](https://www.arduino.cc/en/Main/Software) download the IDE for your system.
+1. Go on [Arduino](https://www.arduino.cc/en/Main/Software) download the IDE for your system.
 
 5. ## How to use 
 
