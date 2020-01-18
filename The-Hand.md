@@ -2,18 +2,8 @@
 ### What is it?
 Our project is a robotic hand controlled by the leap sensor and the emotive sensor.<br>
 It is made in plastic ABS and Flexy:
-
-   <font color = red> Pros: 
-* Easy to print; 
-* suitable for small and large parts; 
-* hard and stiff; 
-* low distorsion; 
-* ambiental respect.
-
-Cons:
-* brittle
-* low resistance to heat
-* Difficult post-production<br>
+* The first one is hard and stronge but it smells very bad.
+* The second one is flexible and resistant 
 
 ### How does it works?
 The mechanism is very simple: we have printed each finger bone separately (Distal, intermedial, proximal and metacarpal) and then we have joined them with seams/joints.<br>
@@ -33,6 +23,10 @@ Servomotors are on the second floor, in a small housing to hold them still.<br>
 In the back we have installed a breadboard for the electric management of servomotors.<br>
 The breadboard is powered and connected to a Arduino board.<br>
 
+<br>
+
+***
+<br>
 
 ## The first hand
 After some research we found an optimal prototype for our project, we printed it but the quality was not high and the material was not flexible enough.<br>
@@ -41,6 +35,11 @@ After some research we found an optimal prototype for our project, we printed it
  So we aborted that project and we destry that, to test the resistance of the PLA.😁<br>
 ![broken_hand](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/schemes/broken_hand.jpg?raw=true)
 
+<br>
+
+***
+
+<br>
 
 ## The last prototype
 Then we found another hand. Being the hand assemblable, we decide to try to print in 3D only the thumb, with the appropriate joints and avoid wasting other material. 
@@ -50,5 +49,12 @@ We had to finish and polish the various parts of the hand and this is the result
 
 Then we try to connect the first finger to the engine of Arduino and it worked properly.<br>
 ![engine+finger](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/schemes/primoditoMotore.jpg?raw=true)
+
+Finding the PLA very unconfortable to use for joints, we decided to use Filaflex: a very flexible filament that is perfect for our needs.<br>
+But... when we inserted the filament into the extruder it rolled around it and it couldn't be removed; so we contacted PRUSA support and he advised us to disassemble the extruder; we looked for a guide and finally we were able to extract the filament and load it properly without problems. <br>
+
+### Connections and last adjustments<br>
+Finally we joined all the pieces of the hand and created, momentarily, a support in Lego and this is the result!
+
 
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
