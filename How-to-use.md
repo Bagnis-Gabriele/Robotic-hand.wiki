@@ -2,9 +2,9 @@
 
 1. ## Leap 
    
-   1. Go on [LeapMotion](https://developer.leapmotion.com/setup/desktop) download and install the v2  version for your OS.
+   1. Go to [LeapMotion](https://developer.leapmotion.com/setup/desktop) download and install the v2  version for your OS.
 
-   2. After have installed Leap Motion, sometimes is necessary install the driver of the Leap. 
+   2. After you installed Leap Motion, sometimes is necessary install the driver of the Leap. 
       
       1. Go to the **Leap Motion** folder:
 
@@ -40,7 +40,7 @@
 
     On the customization screen, scroll down, click “Add python.exe to Path,” and then select “Will be installed on local hard drive.” When you’re done, click “Next.”
 
-   5. You don’t have to make any more decisions after this point. Just click through the wizard to complete the installation. When the installation is finished, you can confirm the installation by opening up Command Prompt and typing the following command:
+   5. You don’t have to make any more decisions after this. Just click through the wizard to complete the installation. When the installation is completed, you can confirm the installation by opening up Command Prompt and typing the following command:
 
       ![](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/schemes/Screenshot%202020-01-14%20at%2009.15.19.png?raw=true)
 
