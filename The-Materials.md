@@ -42,7 +42,7 @@ We used these **servomotor** for **moving fingers**.
 
 ![Printer](http://www.stampa3dsud.it/3266-large_default/kit-original-prusa-i3-mk3.jpg)
 
-We used the **3D printer** for **creating hands**.
+We used the **3D printer** for **creating our hand**.
 
 [Prusa Printer](https://www.prusa3d.it/original-prusa-i3-mk3-it/)
 
