@@ -3,7 +3,7 @@
 Our project is a robotic hand controlled by the Leap sensor and the Emotive Epoc+ sensor.<br>
 It is made in plastic ABS and Flexy:
 * The first one is hard and strong but it smells very bad.
-* The second one is flexible and resistant 
+* The second one is very flexible and resistant 
 
 ### How does it works?
 The mechanism is very simple: we have printed each finger bone separately (Distal, intermedial, proximal and metacarpal) and then we have joined them with seams/joints.<br>
@@ -54,7 +54,8 @@ Finding the PLA very unconfortable to use for joints, we decided to use Filaflex
 But... when we inserted the filament into the extruder it rolled around it and it couldn't be removed; so we contacted PRUSA support and he advised us to disassemble the extruder; we looked for a guide and finally we were able to extract the filament and load it properly without problems. <br>
 
 ### Connections and last adjustments<br>
-Finally we joined all the pieces of the hand and created, momentarily, a support in Lego and this is the result!
+Finally we joined all the pieces of the hand and created, momentarily, a support in Lego and this is the result!:<br>
+![Hand_with_lego](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/hands/mano_complited.jpg?raw=true)
 
 
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
