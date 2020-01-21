@@ -1,8 +1,8 @@
 # Robotic Hand
 ### What is it?
-Our project is a robotic hand controlled by the leap sensor and the emotive sensor.<br>
+Our project is a robotic hand controlled by the Leap sensor and the Emotive Epoc+ sensor.<br>
 It is made in plastic ABS and Flexy:
-* The first one is hard and stronge but it smells very bad.
+* The first one is hard and strong but it smells very bad.
 * The second one is flexible and resistant 
 
 ### How does it works?
