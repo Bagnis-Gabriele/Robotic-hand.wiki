@@ -20,7 +20,7 @@
 
 2. ## Emotiv
     
-   1. Go on [EPOC+](https://www.emotiv.com/epoc/) and buy and install the SDK
+   1. Go on buying an [EPOC+](https://www.emotiv.com/epoc/) and installing the SDK.
 
 3. ## Python
 
