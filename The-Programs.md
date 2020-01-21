@@ -1,5 +1,5 @@
 # The Programs
-The programs that connect the some devices and manage the data have been created by dividing the process into different Steps.
+The programs that connect to the devices and manage the data have been created by dividing the computing into different Steps.
 
 ## ARDUINO
 ***
@@ -9,7 +9,7 @@ The programs that connect the some devices and manage the data have been created
 
     [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Open_close_hand/Open_close_hand.ino)
 
-    In this program we have tested the use of Arduino Servo motors to open and close the hand gradually.
+    In this program we tested the use of Arduino Servo motors to open and close the hand gradually.
 ***
 ***
 2. ### Control of each finger with buttons
@@ -58,7 +58,7 @@ The programs that connect the some devices and manage the data have been created
 
     [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Test_data_collection_from_Leap/Sample.py)
 
-    Testing the use of the Leap with python. In this first phase we read the data of the hands with the Leap, slightly modifying a program provided by the application of the sensor. The other files in the folder are also required to run this program.
+    Testing Leap sensor with python. In this first phase we read the data of the hands with the Leap, slightly modifying a program provided by the application of the sensor. The other files in the folder are also required to run this program.
 ***
 ***
 2. ### Calculating finger distance
@@ -67,16 +67,16 @@ The programs that connect the some devices and manage the data have been created
 
     [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Leap_data_collection_and_finger_distance_calculation/Sample.py)
 
-    Having the data we had to find a way to understand where the fingers were. So we decided to calculate the distance of the fingertips from the center of the hand to understand if the finger was open, closed or in an intermediate state. The other files in the folder are also required to run this program.
+    After receiving data we had to find a way to understand where the fingers were. So we decided to calculate the distance of the fingertips from the center of the hand, so we could know if the finger was open, closed or in an intermediate state. The other files in the folder are also required to run this program.
 ***
 ***
-3. ### Send the data of the Servo motors to Arduino based on the inputs of the Leap
+3. ### Send the data of the Servo motors to Arduino based on the inputs of Leap sensor
 
     `Python`
 
     [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/Leap/Python_program/Sample.py)
 
-    This is the final program. In this script we calculated the data to send to the servomotor based on data received from the Leap. Finally we added the previously tested code to send the data to Arduino. The other files in the folder are also required to run this program.
+    This is the final program. In this script we calculated the data to send to the servomotors based on data received from the Leap. Finally we added the previously tested code to send the data to Arduino. The other files in the folder are also required to run this program.
 ***
 
 ## EMOTIV
@@ -95,7 +95,7 @@ The programs that connect the some devices and manage the data have been created
 
     [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/Emotiv/Emokey.ekm)
 
-    This script is for an Emotiv software and allows you to click a button based on what the user thought. In this case click the "c" key when the user thinks of pulling something towards himself and the "o" key when the user thinks of pushing something away from himself.
+    This script is for Emotiv software and allows you to click a button based on what the user thought. In this case click the "c" key when the user thinks of pulling something towards himself and the "o" key when the user thinks of pushing something away from himself.
 ***
 
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
