@@ -9,5 +9,6 @@ We divided the project in three steps:
 
 <img src="https://raw.githubusercontent.com/Bagnis-Gabriele/Robotic-hand/master/photos/schemes/Project_steps.jpg" alt="Project Steps" width=100%/>
 
+[![Alternate Text]({image-url})]({https://www.youtube.com/watch?v=WvFxJTC5pvA} "Link Title")
 
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
