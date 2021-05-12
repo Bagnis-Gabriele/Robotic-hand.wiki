@@ -45,7 +45,7 @@ The programs that connect to the devices and manage the data have been created b
 
     `Python`
 
-    [View code]()
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/test_code/Sending_Random_Servo_data_to_Arduino_from_python/Sending_Random_Servo_data_to_Arduino_from_python.py)
 
     This program is a test for sending and receiving data from arduino to a PC by Python. The other files in the folder are also required to run this program.
 ***
@@ -89,6 +89,7 @@ The programs that connect to the devices and manage the data have been created b
 
     This program constantly reads keyboard inputs and transforms them into data for Servo motors based on the key pressed; "o" to open the hand and "c" to close the hand. The other files in the folder are also required to run this program.
 ***
+***
 1. ### Automatic click of keys based on thought
 
     `Emokey`
@@ -97,5 +98,45 @@ The programs that connect to the devices and manage the data have been created b
 
     This script is for Emotiv software and allows you to click a button based on what the user thought. In this case click the "c" key when the user thinks of pulling something towards himself and the "o" key when the user thinks of pushing something away from himself.
 ***
+***
+
+## MUSE
+***
+1. ### Connect to muse and read data
+
+    `Python`
+
+    [View repo](https://github.com/Bagnis-Gabriele/Muse2-data_reading)
+
+    These programs read the data from the muse and display them or save them to a CSV file. the programs are based on BlueMuse. For more information go to the Bagnis Gabriele Repository of the link.
+***
+***
+2. ### Training for users
+
+    `Python`
+
+    [View repo](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/training.py)
+
+    The training reads the data transmitted by the user on a CSV file for each user
+***
+***
+3. ### Thought recognition
+
+    `Python`
+
+    [View repo](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/program.py)
+
+    The program uses a perceptron multilayer algorithm to recognize the user's thought starting from the sensor data
+***
+***
+4. ### Thought recognition and send data to hamd
+
+    `Python`
+
+    [View repo](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/on_hand.py)
+
+    The program uses a perceptron multilayer algorithm to recognize the user's thought starting from the sensor data. The result obtained uses it to open and close the hands.
+***
+
 
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
