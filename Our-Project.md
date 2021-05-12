@@ -11,4 +11,9 @@ We divided the project in three steps:
 
 <video src="RoboticHand_2_Video_Pitch-2.mp4" width="320" height="200" controls preload></video>
 
+<video width="320" height="200" controls preload> 
+    <source src="RoboticHand_2_Video_Pitch-2.mp4"></source> 
+    <source src="vRoboticHand_2_Video_Pitch-2.mp4"></source> 
+</video>
+
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
