@@ -9,6 +9,6 @@ We divided the project in three steps:
 
 <img src="https://raw.githubusercontent.com/Bagnis-Gabriele/Robotic-hand/master/photos/schemes/Project_steps.jpg" alt="Project Steps" width=100%/>
 
-[![Alternate Text]()({https://www.youtube.com/watch?v=WvFxJTC5pvA} "Link Title")
+[![prova](https://res.cloudinary.com/marcomontalbano/image/upload/v1620840147/video_to_markdown/images/youtube--WvFxJTC5pvA-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://www.youtube.com/watch?v=WvFxJTC5pvA "prova")
 
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
