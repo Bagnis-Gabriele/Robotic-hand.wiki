@@ -9,7 +9,6 @@ We divided the project in three steps:
 
 <img src="https://raw.githubusercontent.com/Bagnis-Gabriele/Robotic-hand/master/photos/schemes/Project_steps.jpg" alt="Project Steps" width=100%/>
 
-[![IMAGE ALT TEXT HERE](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/RoboticHand_2_Video_Pitch-2.mp4)]
-
+[![IMAGE ALT TEXT HERE](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/RoboticHand_2_Video_Pitch-2.mp4)](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/RoboticHand_2_Video_Pitch-2.mp4)
 
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
