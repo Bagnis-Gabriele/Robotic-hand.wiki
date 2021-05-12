@@ -98,7 +98,6 @@ The programs that connect to the devices and manage the data have been created b
 
     This script is for Emotiv software and allows you to click a button based on what the user thought. In this case click the "c" key when the user thinks of pulling something towards himself and the "o" key when the user thinks of pushing something away from himself.
 ***
-***
 
 ## MUSE
 ***
@@ -115,7 +114,7 @@ The programs that connect to the devices and manage the data have been created b
 
     `Python`
 
-    [View repo](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/training.py)
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/training.py)
 
     The training reads the data transmitted by the user on a CSV file for each user
 ***
@@ -124,7 +123,7 @@ The programs that connect to the devices and manage the data have been created b
 
     `Python`
 
-    [View repo](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/program.py)
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/program.py)
 
     The program uses a perceptron multilayer algorithm to recognize the user's thought starting from the sensor data
 ***
@@ -133,7 +132,7 @@ The programs that connect to the devices and manage the data have been created b
 
     `Python`
 
-    [View repo](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/on_hand.py)
+    [View code](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/definitive_code/muse/on_hand.py)
 
     The program uses a perceptron multilayer algorithm to recognize the user's thought starting from the sensor data. The result obtained uses it to open and close the hands.
 ***
