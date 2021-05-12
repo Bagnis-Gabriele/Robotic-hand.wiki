@@ -11,11 +11,11 @@ We divided the project in three steps:
 
 ![](photos/RoboticHand_2_Video_Pitch-2.mp4)
 
-<img src="/Bagnis-Gabriele/Robotic-hand/blob/master/photos/RoboticHand_2_Video_Pitch-2.mp4" type="video/mp4"/>
+<img src="photos/RoboticHand_2_Video_Pitch-2.mp4" type="video/mp4"/>
 
 
 <video width="320" height="240" controls>
-  <source src="https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/RoboticHand_2_Video_Pitch-2.mp4" type="video/mp4">
+  <source src="photos/RoboticHand_2_Video_Pitch-2.mp4" type="video/mp4">
 </video>
 
 
