@@ -9,4 +9,13 @@ We divided the project in three steps:
 
 <img src="https://raw.githubusercontent.com/Bagnis-Gabriele/Robotic-hand/master/photos/schemes/Project_steps.jpg" alt="Project Steps" width=100%/>
 
+
+<object width="425" height="350">
+  <param name="movie" value="" />
+  <param name="wmode" value="transparent" />
+  <embed src=""
+         type="application/x-shockwave-flash"
+         wmode="transparent" width="425" height="350" />
+</object>
+
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
