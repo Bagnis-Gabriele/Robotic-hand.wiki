@@ -46,4 +46,9 @@ We used the **3D printer** for **creating our hand**.
 
 [Prusa Printer](https://www.prusa3d.it/original-prusa-i3-mk3-it/)
 
+## Muse
+Muse is a wearable brain sensing headband. The device measures brain activity via 4 electroencephalography (EEG) sensors. An accompanying mobile app converts the EEG signal into audio feedback that is fed to the user via headphones.<br>
+![](https://lh3.googleusercontent.com/proxy/HgpawlnFADEGadhbjoo-ucwfHaVb7fH-4B3ugQ3x7h188P9Kp4rmglvz0p1GEqZhXnfp3L1OWbH5lKWmgj9WW0AvKzntYB1R)
+<br>
+
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
