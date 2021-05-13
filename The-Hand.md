@@ -57,5 +57,7 @@ But... when we inserted the filament into the extruder it rolled around it and i
 Finally we joined all the pieces of the hand and created, momentarily, a support in Lego and this is the result!:<br>
 ![Hand_with_lego](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/hands/mano_complited.jpg?raw=true)
 
-
+### The forearm
+The last part of our project involved the construction of a wooden forearm that contained the servomotors, the remaining electrical component and allowed the movement of the wrist.
+![](https://github.com/Bagnis-Gabriele/Robotic-hand/blob/master/photos/avambraccio.jpeg)
 ##### [Return to Home](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki#robotic-hand)
