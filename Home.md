@@ -1,5 +1,5 @@
 # **Robotic Hand**
-### Project of Bagnis Gabriele, Cuniberti Andrea, Lovera Asia and Giavelli Luca.
+### Project of Bagnis Gabriele, Cuniberti Andrea, Bruno Luca, Genovese Tommaso and Giavelli Luca.
 
 * ### [Our Project](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki/Our-Project#our-project)
 * ### [Our Team](https://github.com/Bagnis-Gabriele/Robotic-hand/wiki/Our-Team#our-team)
